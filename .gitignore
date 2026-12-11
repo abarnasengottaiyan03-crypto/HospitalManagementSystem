@@ -1,0 +1,6 @@
+bin/
+*.class
+.metadata/
+*.log
+.DS_Store
+Thumbs.db
